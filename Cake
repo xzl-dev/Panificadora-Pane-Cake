@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pane Cake | Panificadora e Confeitaria em Rancharia-SP</title>
+    <meta name="description" content="A melhor Panificadora e Confeitaria de Rancharia e região. Pães fresquinhos, bolos artesanais, doces e salgados. Venha nos visitar!">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#5D4037', // Marrom café
+                        'secondary': '#D4A373', // Bege dourado
+                        'accent': '#F5F5DC', // Creme
+                        'soft-white': '#FFFDFB'
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-soft-white text-gray-800 font-sans">
+
+    <!-- BOTÃO WHATSAPP FLUTUANTE ATUALIZADO -->
+    <a href="https://wa.me/5518936188128" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-lg z-50 hover:bg-green-600 transition-all transform hover:scale-110">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- HEADER/NAV -->
+    <nav class="fixed w-full z-40 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-serif font-bold text-primary italic">Pane Cake</span>
+            </div>
+            
+            <div class="hidden md:flex space-x-8 font-medium text-primary">
+                <a href="#home" class="hover:text-secondary transition">Início</a>
+                <a href="#sobre" class="hover:text-secondary transition">Sobre</a>
+                <a href="#produtos" class="hover:text-secondary transition">Produtos</a>
+                <a href="#galeria" class="hover:text-secondary transition">Galeria</a>
+                <a href="#contato" class="hover:text-secondary transition">Contato</a>
+            </div>
+
+            <a href="#localizacao" class="bg-primary text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-secondary transition">Como Chegar</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=2000" alt="Pães fresquinhos" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/40"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-4xl md:text-7xl font-serif text-white mb-4 drop-shadow-lg">Panificadora e Confeitaria <br><span class="text-secondary italic">Pane Cake</span></h1>
+            <p class="text-xl md:text-2xl text-white mb-8 font-light italic">"Pães e confeitaria fresquinhos todos os dias."</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#produtos" class="bg-secondary text-white px-8 py-4 rounded-md font-bold hover:bg-white hover:text-secondary transition-all shadow-xl">VER PRODUTOS</a>
+                <!-- Link do WhatsApp atualizado no botão principal -->
+                <a href="https://wa.me/5518936188128" target="_blank" class="bg-white text-primary px-8 py-4 rounded-md font-bold hover:bg-primary hover:text-white transition-all shadow-xl">ENCOMENDAR VIA WHATSAPP</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMOÇÃO DO DIA -->
+    <div class="bg-secondary/20 py-4">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-primary font-semibold uppercase tracking-widest text-sm">
+                <i class="fas fa-star mr-2"></i> Produto do Dia: Bolo de Milho Artesanal - R$ 18,90 <i class="fas fa-star ml-2"></i>
+            </p>
+        </div>
+    </div>
+
+    <!-- SOBRE NÓS -->
+    <section id="sobre" class="py-20 container mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=800" alt="Nossa Padaria" class="rounded-lg shadow-2xl">
+                <div class="absolute -bottom-6 -right-6 bg-white p-6 shadow-xl rounded-lg hidden md:block">
+                    <p class="text-primary font-serif text-2xl font-bold">Desde 2010</p>
+                    <p class="text-gray-500">Qualidade em Rancharia</p>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-3xl md:text-4xl font-serif text-primary mb-6">Tradição e Sabor no Coração de Rancharia</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    A <strong>Pane Cake</strong> nasceu do sonho de oferecer à nossa cidade produtos que unem a tradição da panificação artesanal com a sofisticação da confeitaria moderna. Cada pão que sai do nosso forno e cada bolo decorado é feito com ingredientes selecionados e muito carinho.
+                </p>
+                <p class="text-gray-600 mb-8 leading-relaxed">
+                    Nosso compromisso é com o seu sorriso logo cedo. Contamos com uma equipe apaixonada e um ambiente acolhedor para receber você e sua família.
+                </p>
+                <div class="grid grid-cols-2 gap-4 text-center">
+                    <div class="p-4 bg-accent rounded-lg">
+                        <i class="fas fa-bread-slice text-secondary text-2xl mb-2"></i>
+                        <p class="font-bold text-primary">Ingredientes Premium</p>
+                    </div>
+                    <div class="p-4 bg-accent rounded-lg">
+                        <i class="fas fa-heart text-secondary text-2xl mb-2"></i>
+                        <p class="font-bold text-primary">Atendimento Familiar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section id="produtos" class="py-20 bg-accent/30">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif text-primary mb-2">Nossas Delícias</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                    <div class="overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=400" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-primary">Pães Tradicionais</h3>
+                        <p class="text-gray-600 text-sm">Pão francês crocante, integral e baguetes saídas na hora.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                    <div class="overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=400" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-primary">Bolos Decorados</h3>
+                        <p class="text-gray-600 text-sm">Personalizados para aniversários e momentos especiais.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                    <div class="overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=400" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-primary">Doces & Tortas</h3>
+                        <p class="text-gray-600 text-sm">Bombons, éclairs e tortas holandesas irresistíveis.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                    <div class="overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1541533848490-bc8115cd6522?auto=format&fit=crop&q=80&w=400" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-primary">Salgados</h3>
+                        <p class="text-gray-600 text-sm">Coxinhas, quibes e empadas feitas com massa artesanal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVALIAÇÕES -->
+    <section class="py-20 bg-primary text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-serif mb-4">O que dizem nossos clientes</h2>
+                <div class="flex justify-center items-center space-x-2 text-yellow-400">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <span class="text-white ml-2">4.9 no Google Maps</span>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/10 p-8 rounded-lg border border-white/20 italic">
+                    <p class="mb-4">"O melhor pão de queijo da região e o atendimento é sempre muito cordial."</p>
+                    <p class="font-bold text-secondary text-right">- Maria Silva</p>
+                </div>
+                <div class="bg-white/10 p-8 rounded-lg border border-white/20 italic">
+                    <p class="mb-4">"Encomendei o bolo de aniversário e estava divino. Todos amaram."</p>
+                    <p class="font-bold text-secondary text-right">- João Pereira</p>
+                </div>
+                <div class="bg-white/10 p-8 rounded-lg border border-white/20 italic">
+                    <p class="mb-4">"Lugar aconchegante para um café da tarde em Rancharia."</p>
+                    <p class="font-bold text-secondary text-right">- Ana Souza</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-serif text-primary mb-12">Nossa Vitrine</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=400" class="rounded shadow hover:opacity-90 transition">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&q=80&w=400" class="rounded shadow hover:opacity-90 transition">
+                <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&q=80&w=400" class="rounded shadow hover:opacity-90 transition">
+                <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&q=80&w=400" class="rounded shadow hover:opacity-90 transition">
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section id="localizacao" class="py-20 bg-accent/20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-serif text-primary mb-6">Onde Estamos</h2>
+                    <p class="text-gray-700 mb-4"><i class="fas fa-map-marker-alt text-secondary mr-2"></i> Rua Principal, 123 - Centro, Rancharia - SP</p>
+                    <p class="text-gray-700 mb-6"><i class="fas fa-clock text-secondary mr-2"></i> Seg a Sáb: 06:00 às 20:00 | Dom: 07:00 às 12:00</p>
+                    <a href="https://maps.google.com" target="_blank" class="inline-block bg-primary text-white px-8 py-3 rounded shadow hover:bg-secondary transition">
+                        <i class="fas fa-route mr-2"></i> TRAÇAR ROTA
+                    </a>
+                </div>
+                <div class="h-80 bg-gray-300 rounded-lg overflow-hidden shadow-lg">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14742.668988647038!2d-50.8938155!3d-22.2243282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94943033f678f845%3A0xf69335a967523f2f!2sRancharia%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1690000000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO ATUALIZADO COM O NOVO NÚMERO -->
+    <section id="contato" class="py-20">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden grid md:grid-cols-2">
+                <div class="p-10 bg-primary text-white">
+                    <h3 class="text-2xl font-serif mb-6">Entre em contato</h3>
+                    <div class="space-y-4">
+                        <!-- Número de WhatsApp exibido e linkado -->
+                        <a href="https://wa.me/5518936188128" target="_blank" class="flex items-center hover:text-secondary transition">
+                            <i class="fab fa-whatsapp mr-4 text-xl"></i> (18) 93618-8128
+                        </a>
+                        <p class="flex items-center"><i class="fas fa-phone mr-4 text-xl"></i> (18) 3265-0000</p>
+                        <p class="flex items-center"><i class="fab fa-instagram mr-4 text-xl"></i> @panecakerancharia</p>
+                    </div>
+                </div>
+                <div class="p-10">
+                    <form action="#" class="space-y-4">
+                        <input type="text" placeholder="Seu Nome" class="w-full p-3 border rounded focus:outline-secondary">
+                        <input type="email" placeholder="Seu E-mail" class="w-full p-3 border rounded focus:outline-secondary">
+                        <textarea placeholder="Sua Mensagem" rows="4" class="w-full p-3 border rounded focus:outline-secondary"></textarea>
+                        <button class="w-full bg-secondary text-white font-bold py-3 rounded hover:bg-primary transition">ENVIAR MENSAGEM</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-primary text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-serif italic mb-4">Pane Cake</h2>
+            <p class="text-gray-400 text-sm mb-6">© 2023 Panificadora e Confeitaria Pane Cake - Rancharia/SP. <br> Todos os direitos reservados.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="hover:text-secondary"><i class="fab fa-facebook-f text-xl"></i></a>
+                <a href="#" class="hover:text-secondary"><i class="fab fa-instagram text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        section {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+</body>
+</html>
